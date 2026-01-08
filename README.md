@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LONDON VIP License Management System
 
 A complete, enterprise-grade license management system for Android applications.
@@ -88,3 +89,6 @@ A complete, enterprise-grade license management system for Android applications.
 - Change the `JWT_SECRET` in `.env` immediately.
 - Change the default admin password after first login.
 - Enable HTTPS (SSL) on your web server (Nginx/Apache) using Let's Encrypt.
+=======
+# londonvippanel
+>>>>>>> eeb56794335632bc2712ddea0fdeffcdd0f9cd3a
